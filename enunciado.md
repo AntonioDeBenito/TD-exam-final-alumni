@@ -39,7 +39,7 @@
 # Challenge 4: ¿Sigues vivo?
 
 **Objetivo:** Que Kubernetes detecte si la aplicación deja de responder.
-
+aa
 * **Tarea:** Configurar en el Deployment del Challenge 2 una `livenessProbe` HTTP sobre `/probe` cada 2 segundos. Los pods deben permanecer sin reinicios.
 
 # Challenge 5: A mano no se toca
